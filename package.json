@@ -1,6 +1,6 @@
 {
   "name": "nobait-audit-desktop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NoBait Audit Desktop — Zero-Upload Local Source Code & JAR/WAR SAST Workbench",
   "private": true,
   "type": "module",

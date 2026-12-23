@@ -1,6 +1,6 @@
 [package]
 name = "nobait-audit-desktop"
-version = "1.0.0"
+version = "1.0.1"
 description = "NoBait Audit Desktop — Zero-Upload Local SAST & Taint Analysis Workbench"
 authors = ["NoBait Security Team <security@nobait.org>"]
 edition = "2021"

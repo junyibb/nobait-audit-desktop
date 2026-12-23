@@ -282,7 +282,7 @@ export default function App() {
       <header className="topbar">
         <div className="topbar-left">
           <span className="brand">
-            <ShieldCheck size={16} color="#01dd6d" />
+            <ShieldCheck size={16} color="#018742" />
             NoBait Audit Desktop
           </span>
           <span className="badge-zero">100% 本地零上传 · 代码不出本机</span>
@@ -317,7 +317,7 @@ export default function App() {
 
         <div className="topbar-right">
           <button type="button" className="btn" onClick={() => setShowLicenseModal(true)}>
-            <Crown size={14} color={license.tier === "FREE" ? "#9898a6" : "#01dd6d"} />
+            <Crown size={14} color={license.tier === "FREE" ? "#64748b" : "#018742"} />
             <span>{license.tier} 会员</span>
           </button>
         </div>
@@ -544,10 +544,10 @@ export default function App() {
                           size={13}
                           color={
                             step.role === "SINK"
-                              ? "#f87171"
+                              ? "#dc2626"
                               : step.role === "SOURCE"
-                                ? "#fbbf24"
-                                : "#38bdf8"
+                                ? "#b45309"
+                                : "#0284c7"
                           }
                         />
                         <span className="mono" style={{ fontSize: 11, fontWeight: 700 }}>
@@ -724,7 +724,8 @@ export default function App() {
                 <pre
                   className="mono"
                   style={{
-                    background: "#0a0a0d",
+                    background: "#f8fafc",
+                    color: "#0f172a",
                     padding: 10,
                     borderRadius: 6,
                     overflow: "auto",
@@ -745,13 +746,13 @@ export default function App() {
                 <pre
                   className="mono"
                   style={{
-                    background: "#0a0a0d",
+                    background: "#f0fdf4",
                     padding: 10,
                     borderRadius: 6,
                     overflow: "auto",
                     fontSize: 11,
-                    color: "#86efac",
-                    border: "1px solid rgba(1, 221, 109, 0.28)",
+                    color: "#166534",
+                    border: "1px solid rgba(1, 135, 66, 0.25)",
                   }}
                 >
                   {selectedFinding.suggestedDiff}
@@ -776,7 +777,7 @@ export default function App() {
           style={{
             position: "fixed",
             inset: 0,
-            background: "rgba(0,0,0,0.65)",
+            background: "rgba(15,23,42,0.45)",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
@@ -791,10 +792,11 @@ export default function App() {
               border: "1px solid var(--border)",
               borderRadius: 12,
               padding: 20,
+              boxShadow: "0 16px 40px rgba(15,23,42,0.16)",
             }}
           >
             <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 8 }}>
-              <CheckCircle2 size={16} color="#01dd6d" />
+              <CheckCircle2 size={16} color="#018742" />
               <strong>同步 NoBait PRO / MAX 订阅授权</strong>
             </div>
             <p style={{ color: "var(--muted)", fontSize: 12, marginTop: 0 }}>
